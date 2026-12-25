@@ -1,7 +1,7 @@
 /* Hypermotion Tracker service worker — app shell + cached static assets.
  * League chunks and major-league crests are cached at runtime by the
  * cache-first handler; the Hypermotion crests are precached with the shell. */
-const CACHE = 'ht-v6'
+const CACHE = 'ht-v7'
 const ROOT = new URL('./', self.location.href)
 const INDEX_URL = new URL('index.html', ROOT).href
 const TEAM_KEYS = [
