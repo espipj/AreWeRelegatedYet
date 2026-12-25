@@ -1,0 +1,34 @@
+{
+  "name": "Hypermotion Tracker",
+  "short_name": "Hypermotion",
+  "description": "Follow clubs in LaLiga Hypermotion, the Premier League, La Liga, Serie A, Bundesliga and Ligue 1 through decades of season data: promotion, European and relegation thresholds, a points predictor and head-to-head records.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#f3f5f9",
+  "theme_color": "#0b4ea2",
+  "categories": ["sports", "utilities"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
