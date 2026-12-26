@@ -1,4 +1,4 @@
-import{l as e,s as t}from"./index-C3gDAsVh.js";var n=e(),r=`★ BREAKING: Oviedo sign a 14-year-old regen from 1998! ★ RUMOUR: The play-offs are moving to GeoCities! ★ UNDER CONSTRUCTION: This page is best viewed at 800x600 ★ SIGN MY GUESTBOOK! ★ HOTTEST TRANSFER: A fax machine for the sporting director! ★ `,i=`Welcome to my Guestbook!
+import{l as e,s as t}from"./index-BHiCm95_.js";var n=e(),r=`★ BREAKING: Oviedo sign a 14-year-old regen from 1998! ★ RUMOUR: The play-offs are moving to GeoCities! ★ UNDER CONSTRUCTION: This page is best viewed at 800x600 ★ SIGN MY GUESTBOOK! ★ HOTTEST TRANSFER: A fax machine for the sporting director! ★ `,i=`Welcome to my Guestbook!
 
 AOL User 1998 from Dial-Up, Spain wrote:
 "kewl site!!! 10/10 would get relegated again"
