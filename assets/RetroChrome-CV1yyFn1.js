@@ -1,0 +1,6 @@
+import{l as e,s as t}from"./index-BoanxWNU.js";var n=e(),r=`★ BREAKING: Oviedo sign a 14-year-old regen from 1998! ★ RUMOUR: The play-offs are moving to GeoCities! ★ UNDER CONSTRUCTION: This page is best viewed at 800x600 ★ SIGN MY GUESTBOOK! ★ HOTTEST TRANSFER: A fax machine for the sporting director! ★ `,i=`Welcome to my Guestbook!
+
+AOL User 1998 from Dial-Up, Spain wrote:
+"kewl site!!! 10/10 would get relegated again"
+
+Thanks for visiting my 90s homepage!`;function a(){let{retro:e,toggleRetro:a}=t();return e?n.jsxs(n.Fragment,{children:[n.jsx(`div`,{className:`retro-ticker`,"aria-hidden":`true`,children:n.jsxs(`div`,{className:`retro-ticker-track`,children:[n.jsx(`span`,{children:r}),n.jsx(`span`,{children:r})]})}),n.jsxs(`div`,{className:`retro-chrome-footer`,role:`region`,"aria-label":`90s retro footer`,children:[n.jsx(`span`,{className:`retro-lcd`,children:`You are visitor #004,218`}),n.jsx(`button`,{type:`button`,className:`retro-guestbook`,onClick:()=>window.alert(i),children:`Sign my Guestbook!`}),n.jsxs(`span`,{className:`retro-netscape-badge`,children:[n.jsx(`span`,{"aria-hidden":`true`,children:`🌐`}),` Best viewed in Netscape Navigator 4.0 (800x600)`]})]}),n.jsx(`button`,{type:`button`,className:`retro-exit`,onClick:a,children:`Exit 90s Mode`})]}):null}export{a as RetroChrome};
